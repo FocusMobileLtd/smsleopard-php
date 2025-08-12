@@ -1,5 +1,5 @@
 {
-    "name": "smsleopard/smsleopard",
+    "name": "njau-dev/smsleopard-php",
     "description": "SMS api client for SMSLeopard.",
     "keywords": ["sms", "bulk sms", "smsleopard", "api"],
     "type": "library",
